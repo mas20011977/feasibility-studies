@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دراسة جدوى استثمارية مخصصة | محمد أحمد سعيد حسن، CMA</title>
+<meta name="description" content="دراسة جدوى مخصصة لمشروعك: السوق، رأس المال، التكاليف، التدفقات النقدية، NPV وIRR وفترة الاسترداد، مع نموذج Excel مفتوح ومصادر لكل رقم.">
+<style>
+:root{
+  --bg:#0a0a0b;--panel:#121214;--panel2:#16140f;--line:#2b261e;
+  --gold:#c9a961;--gold2:#e3c98a;--ink:#efeae1;--muted:#a49e93;--dim:#726c63;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--ink);line-height:1.8;
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:900px;margin:0 auto;padding:26px 20px 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  border-bottom:1px solid var(--line);padding-bottom:16px}
+.brand{font-size:15px;color:var(--gold2);letter-spacing:.01em}
+.brand em{display:block;font-style:normal;color:var(--dim);font-size:12.5px;letter-spacing:.08em}
+#langBtn{background:transparent;border:1px solid var(--line);color:var(--muted);
+  padding:8px 14px;font:inherit;font-size:13px;cursor:pointer;border-radius:2px}
+#langBtn:hover{border-color:var(--gold);color:var(--gold2)}
+.hero{padding:44px 0 8px}
+.kicker{color:var(--gold);font-size:12.5px;letter-spacing:.22em;margin:0 0 14px;text-transform:uppercase}
+h1{font-size:clamp(27px,4.6vw,42px);line-height:1.4;margin:0 0 16px;font-weight:600;letter-spacing:-.01em}
+.lead{color:var(--muted);font-size:17px;max-width:62ch;margin:0 0 26px}
+.byline{color:var(--dim);font-size:14px;margin:0 0 26px}
+.byline b{color:var(--muted);font-weight:600}
+.btn{display:inline-block;background:linear-gradient(180deg,#e6cd90,#c9a961);color:#171310;
+  padding:14px 30px;border-radius:2px;text-decoration:none;font-weight:700;font-size:15.5px}
+.btn:hover{filter:brightness(1.06)}
+section{margin-top:52px}
+h2{font-size:21px;font-weight:600;margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+h2:after{content:"";display:block;width:52px;height:2px;background:var(--gold);margin-top:-13px;margin-bottom:11px}
+html[dir="rtl"] h2:after{margin-inline-start:0}
+ul.items{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+@media(min-width:740px){ul.items{grid-template-columns:1fr 1fr}}
+ul.items li{background:var(--panel);border:1px solid var(--line);
+  border-inline-start:2px solid var(--gold);padding:15px 17px;border-radius:2px}
+ul.items b{display:block;color:var(--gold2);font-size:15px;font-weight:600;margin-bottom:3px}
+ul.items span{color:var(--muted);font-size:14.5px}
+.tiers{display:grid;gap:14px}
+@media(min-width:740px){.tiers{grid-template-columns:repeat(3,1fr)}}
+.tier{background:var(--panel);border:1px solid var(--line);padding:22px 20px;border-radius:2px;display:flex;flex-direction:column}
+.tier.feat{border-color:var(--gold);background:var(--panel2)}
+.tier h3{margin:0 0 4px;font-size:16px;color:var(--ink);font-weight:600}
+.tier .for{color:var(--dim);font-size:13px;margin:0 0 14px;min-height:38px}
+.price{font-size:30px;color:var(--gold2);font-weight:600;line-height:1.2}
+.price small{font-size:12.5px;color:var(--dim);font-weight:400}
+.tier ul{padding-inline-start:18px;margin:14px 0 0;color:var(--muted);font-size:14.5px}
+.tier ul li{margin-bottom:6px}
+.tier .dur{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);
+  color:var(--dim);font-size:13px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-inline-start:46px;margin-bottom:16px;color:var(--muted)}
+.steps li b{color:var(--ink);font-weight:600}
+.steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;
+  width:28px;height:28px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:13.5px}
+.why{list-style:none;padding:0;margin:0}
+.why li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.why li:last-child{border-bottom:0}
+.why b{color:var(--gold2);font-weight:600}
+.callout{background:var(--panel2);border:1px solid var(--line);border-inline-start:3px solid var(--gold);
+  padding:18px 20px;border-radius:2px}
+.callout p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.callout p:last-child{margin-bottom:0}
+.cta{text-align:center;border:1px solid var(--line);background:var(--panel);
+  padding:34px 22px;border-radius:2px;margin-top:52px}
+.cta p{color:var(--muted);max-width:52ch;margin:0 auto 22px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;
+  color:var(--dim);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+html[data-lang="en"] .l-ar{display:none}
+html[data-lang="ar"] .l-en{display:none}
+html[data-lang="en"] h1{letter-spacing:-.02em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div class="brand">
+      <span class="l-ar">محمد أحمد سعيد حسن <em>محاسب إداري معتمد CMA</em></span>
+      <span class="l-en">Mohamad Ahmad Said Hassan <em>CMA, Certified Management Accountant</em></span>
+    </div>
+    <button id="langBtn" type="button">English</button>
+  </div>
+
+  <div class="l-ar">
+    <div class="hero">
+      <p class="kicker">دراسات جدوى استثمارية</p>
+      <h1>قرار الاستثمار يبدأ بأرقام يمكن الدفاع عنها</h1>
+      <p class="lead">أُعِدّ لك دراسة جدوى كاملة لمشروعك: حجم السوق، رأس المال المطلوب، التكاليف، التدفقات النقدية، ومؤشرات العائد، مع نموذج Excel مفتوح تعدّل فيه الافتراضات بنفسك، ولكل رقم مصدره.</p>
+      <p class="byline">إعداد: <b>محمد أحمد سعيد حسن</b>، محاسب إداري معتمد (CMA)</p>
+      <a class="btn" href="https://wa.me/201098024355">اطلب دراسة لمشروعك</a>
+    </div>
+
+    <section>
+      <h2>ما تحصل عليه</h2>
+      <ul class="items">
+        <li><b>تحليل السوق</b><span>حجم الطلب، شرائح العملاء، المنافسون، والسعر السائد في السوق.</span></li>
+        <li><b>رأس المال المطلوب</b><span>التأسيس والمعدات والتجهيزات ورأس المال العامل، بندًا بندًا.</span></li>
+        <li><b>التكاليف التشغيلية</b><span>شهرية وسنوية، ثابتة ومتغيرة، بأسعار موردين أو أسعار سوق معلنة.</span></li>
+        <li><b>نقطة التعادل</b><span>كم تبيع شهريًا قبل أن تبدأ في الربح، وحجم الخسارة في أول شهور.</span></li>
+        <li><b>التدفقات النقدية</b><span>توقعات خمس سنوات، شهرية في السنة الأولى ثم سنوية.</span></li>
+        <li><b>مؤشرات العائد</b><span>صافي القيمة الحالية NPV، معدل العائد الداخلي IRR، وفترة الاسترداد.</span></li>
+        <li><b>تحليل الحساسية</b><span>ماذا يحدث للعائد لو انخفض السعر 10% أو ارتفعت التكلفة 15%.</span></li>
+        <li><b>نموذج Excel</b><span>كل المعادلات مفتوحة: تغيّر افتراضًا وترى النتيجة فورًا.</span></li>
+        <li><b>المصادر</b><span>لكل رقم مصدره: جهة إحصائية، تقرير قطاع، عرض سعر مورد، أو مدخل منك موثّق.</span></li>
+        <li><b>ملخص تنفيذي</b><span>صفحتان تصلحان للتقديم للبنك أو الشريك أو المستثمر.</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>ثلاث درجات حسب العمق</h2>
+      <div class="tiers">
+        <div class="tier">
+          <h3>الأساسية</h3>
+          <p class="for">لمشروع صغير أو نشاط قائم يريد التوسع في فرع واحد.</p>
+          <div class="price">500 <small>دولار</small></div>
+          <ul>
+            <li>تحليل سوق مختصر</li>
+            <li>رأس المال والتكاليف التشغيلية</li>
+            <li>نقطة التعادل</li>
+            <li>تدفقات خمس سنوات</li>
+            <li>نموذج Excel وملخص تنفيذي</li>
+          </ul>
+          <p class="dur">المدة المعتادة: 7 أيام عمل</p>
+        </div>
+        <div class="tier feat">
+          <h3>الاحترافية</h3>
+          <p class="for">لمشروع متوسط أو منتج جديد أو سوق لم تُختبر بعد.</p>
+          <div class="price">900 <small>دولار</small></div>
+          <ul>
+            <li>كل ما في الأساسية</li>
+            <li>تحليل منافسين مفصّل</li>
+            <li>ثلاثة سيناريوهات: متحفظ وأساسي ومتفائل</li>
+            <li>تحليل حساسية كامل</li>
+            <li>جولة مراجعة واحدة</li>
+          </ul>
+          <p class="dur">المدة المعتادة: 12 يوم عمل</p>
+        </div>
+        <div class="tier">
+          <h3>الاستثمارية</h3>
+          <p class="for">للتقديم إلى بنك أو مستثمر أو شريك تمويل.</p>
+          <div class="price">2000 <small>دولار</small></div>
+          <ul>
+            <li>كل ما في الاحترافية</li>
+            <li>هيكل التمويل وجدول السداد</li>
+            <li>تحليل المخاطر وخطة التخفيف</li>
+            <li>عرض تقديمي 10 إلى 12 شريحة</li>
+            <li>جلستا مراجعة مع فريقك</li>
+          </ul>
+          <p class="dur">المدة المعتادة: 3 أسابيع</p>
+        </div>
+      </div>
+      <p style="color:var(--dim);font-size:13.5px;margin-top:16px">السعر والمدة يُثبَّتان في عرض مكتوب قبل البدء. الدفع 50% مقدمًا و50% عند التسليم.</p>
+    </section>
+
+    <section>
+      <h2>كيف نعمل</h2>
+      <ol class="steps">
+        <li><b>رسالة واحدة على واتساب.</b> فكرة المشروع، المدينة، وحجم رأس المال التقريبي. لا حاجة إلى مستندات في هذه المرحلة.</li>
+        <li><b>مكالمة 30 دقيقة.</b> أستوضح الأرقام الناقصة: الطاقة، الأسعار، عدد العاملين، وطريقة التمويل.</li>
+        <li><b>عرض مكتوب.</b> النطاق والسعر وموعد التسليم، قبل أي دفع.</li>
+        <li><b>التنفيذ والتسليم.</b> 50% مقدمًا، ثم الدراسة ونموذج Excel، ثم جولة مراجعة واحدة على ما ترغب في تعديله.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>لماذا أنا</h2>
+      <ul class="why">
+        <li><b>محاسب إداري معتمد (CMA)</b>: التكاليف والتدفقات والعائد هي تخصص المحاسب الإداري، لا مجال للتقدير الشخصي.</li>
+        <li><b>36 دراسة جدوى منشورة في قطاعات حقيقية:</b> الأغذية، التعبئة، التغليف، الأعلاف، مستحضرات التجميل، المكملات، المطابخ الإنتاجية، وإعادة تدوير الزيوت.</li>
+        <li><b>أرقام قابلة للفحص:</b> كل افتراض مكتوب، وكل مصدر مذكور، وكل معادلة مفتوحة في ملف Excel.</li>
+        <li><b>العمل بالعربية والإنجليزية:</b> دراسة عربية لجهات التمويل المحلية، وملف إنجليزي للمستثمر الأجنبي عند الطلب.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>حدود واضحة</h2>
+      <div class="callout">
+        <p>الدراسة أداة قرار، وليست وعدًا بأرباح. كل الأرقام تقديرات مبنية على مدخلاتك وعلى مصادر معلنة، والنتيجة تعتمد على التنفيذ وظروف السوق.</p>
+        <p>لا أُصدر تراخيص أو شهادات، ولا أتوسط في تمويل. أُعِدّ الدراسة نفسها والملفات التي تُقدَّم بها.</p>
+        <p>الأسعار أعلاه للمشروعات داخل مصر والخليج. مشروع خارجها يُسعَّر في العرض المكتوب.</p>
+      </div>
+    </section>
+
+    <div class="cta">
+      <p>ابعت فكرة مشروعك في رسالة واحدة على واتساب، وسأرد بسؤالين قبل أن أذكر السعر.</p>
+      <a class="btn" href="https://wa.me/201098024355">واتساب</a>
+    </div>
+  </div>
+
+  <div class="l-en">
+    <div class="hero">
+      <p class="kicker">Custom feasibility studies</p>
+      <h1>Investment decisions start with numbers you can defend</h1>
+      <p class="lead">A complete feasibility study for your project: market size, capital required, operating costs, cash flow and return metrics, with an open Excel model you can adjust yourself, and a source behind every figure.</p>
+      <p class="byline">Prepared by <b>Mohamad Ahmad Said Hassan</b>, CMA, Certified Management Accountant</p>
+      <a class="btn" href="https://wa.me/201098024355">Request a study</a>
+    </div>
+
+    <section>
+      <h2>What you receive</h2>
+      <ul class="items">
+        <li><b>Market analysis</b><span>Demand, customer segments, competitors and prevailing market pricing.</span></li>
+        <li><b>Capital required</b><span>Setup, equipment, fit-out and working capital, item by item.</span></li>
+        <li><b>Operating costs</b><span>Monthly and annual, fixed and variable, at supplier or published market prices.</span></li>
+        <li><b>Break-even</b><span>What you must sell each month before you make a profit, and the loss in the early months.</span></li>
+        <li><b>Cash flow</b><span>Five-year projections, monthly in year one and annual thereafter.</span></li>
+        <li><b>Return metrics</b><span>NPV, IRR and payback period.</span></li>
+        <li><b>Sensitivity</b><span>What happens to the return if price falls 10% or cost rises 15%.</span></li>
+        <li><b>Excel model</b><span>Every formula open: change an assumption and see the result immediately.</span></li>
+        <li><b>Sources</b><span>Each figure carries its source: statistical agency, sector report, supplier quote, or a documented input from you.</span></li>
+        <li><b>Executive summary</b><span>Two pages you can hand to a bank, a partner or an investor.</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Three levels of depth</h2>
+      <div class="tiers">
+        <div class="tier">
+          <h3>Essential</h3>
+          <p class="for">A small project, or an existing business adding one branch.</p>
+          <div class="price">$500</div>
+          <ul>
+            <li>Concise market analysis</li>
+            <li>Capital and operating costs</li>
+            <li>Break-even</li>
+            <li>Five-year cash flow</li>
+            <li>Excel model and executive summary</li>
+          </ul>
+          <p class="dur">Typical timeline: 7 working days</p>
+        </div>
+        <div class="tier feat">
+          <h3>Professional</h3>
+          <p class="for">A mid-size project, a new product, or an untested market.</p>
+          <div class="price">$900</div>
+          <ul>
+            <li>Everything in Essential</li>
+            <li>Detailed competitor analysis</li>
+            <li>Three scenarios: conservative, base, optimistic</li>
+            <li>Full sensitivity analysis</li>
+            <li>One review round</li>
+          </ul>
+          <p class="dur">Typical timeline: 12 working days</p>
+        </div>
+        <div class="tier">
+          <h3>Investment grade</h3>
+          <p class="for">For a bank, an investor or a funding partner.</p>
+          <div class="price">$2,000</div>
+          <ul>
+            <li>Everything in Professional</li>
+            <li>Funding structure and repayment schedule</li>
+            <li>Risk analysis and mitigation</li>
+            <li>10 to 12 slide deck</li>
+            <li>Two review sessions with your team</li>
+          </ul>
+          <p class="dur">Typical timeline: 3 weeks</p>
+        </div>
+      </div>
+      <p style="color:var(--dim);font-size:13.5px;margin-top:16px">Price and timeline are fixed in a written proposal before work starts. Payment is 50% in advance and 50% on delivery.</p>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><b>One WhatsApp message.</b> The project idea, the city, and the approximate capital. No documents needed at this stage.</li>
+        <li><b>A 30-minute call.</b> I confirm the missing numbers: capacity, pricing, headcount and how the project is funded.</li>
+        <li><b>A written proposal.</b> Scope, price and delivery date, before any payment.</li>
+        <li><b>Build and deliver.</b> 50% in advance, then the study and the Excel model, then one review round on what you want changed.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Why me</h2>
+      <ul class="why">
+        <li><b>CMA, Certified Management Accountant</b>: cost, cash flow and return are the management accountant's discipline, not personal estimation.</li>
+        <li><b>36 published feasibility studies</b> across real sectors: food, bottling, packaging, animal feed, cosmetics, supplements, central kitchens and used cooking oil recycling.</li>
+        <li><b>Figures you can check:</b> every assumption written down, every source named, every formula open in the Excel file.</li>
+        <li><b>Arabic and English:</b> an Arabic study for local lenders, and an English file for a foreign investor on request.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Clear limits</h2>
+      <div class="callout">
+        <p>A study is a decision tool, not a promise of profit. All figures are estimates built on your inputs and on published sources, and the outcome depends on execution and market conditions.</p>
+        <p>I do not issue licences or certificates and I do not broker financing. I prepare the study and the files you submit with it.</p>
+        <p>Prices above cover projects in Egypt and the Gulf. A project elsewhere is priced in the written proposal.</p>
+      </div>
+    </section>
+
+    <div class="cta">
+      <p>Send your project idea in one WhatsApp message, and I will reply with two questions before I name a price.</p>
+      <a class="btn" href="https://wa.me/201098024355">WhatsApp</a>
+    </div>
+  </div>
+
+  <footer>
+    <span class="l-ar">محمد أحمد سعيد حسن · CMA · ديسمبر 2026</span>
+    <span class="l-en">Mohamad Ahmad Said Hassan · CMA · December 2026</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  var btn = document.getElementById('langBtn');
+  function apply(lang){
+    root.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang);
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    btn.textContent = lang === 'ar' ? 'English' : 'العربية';
+    document.title = lang === 'ar'
+      ? 'دراسة جدوى استثمارية مخصصة | محمد أحمد سعيد حسن، CMA'
+      : 'Custom feasibility study | Mohamad Ahmad Said Hassan, CMA';
+  }
+  btn.addEventListener('click', function(){
+    apply(root.getAttribute('data-lang') === 'ar' ? 'en' : 'ar');
+    window.scrollTo(0,0);
+  });
+  apply(root.getAttribute('data-lang') || 'ar');
+})();
+</script>
+</body>
+</html>
